@@ -1,0 +1,23 @@
+{
+  "BANNER_TEXT": "Hub v{{hubVersion}} đã sẵn sàng và sẽ được cài đặt sau khi khởi động lại",
+  "BANNER_TITLE": "Có cập nhật Hub mới",
+  "DEPRECATED": "Đã lỗi sử dụng",
+  "DEPRECATED_OS_DETECTED": "Phát hiện hệ điều hành lỗi thời",
+  "DOWNLOADING_UPDATE_TITLE": "Đang tải Hub v{{hubVersion}}",
+  "MSIX_FAILURE_REASON": "Windows thông báo: {{reason}}",
+  "MSIX_FAILURE_SEE_EVENT_LOG": "Để tìm hiểu lý do, hãy mở Event Viewer và kiểm tra log AppXDeploymentServer.",
+  "MSIX_PACKAGE_REJECTED": "Windows không thể cài đặt cập nhật Hub.",
+  "MSIX_ROLLBACK_NOT_INSTALLED": "Windows không hoàn thành việc rollback Hub từ phiên bản {{fromVersion}} sang {{toVersion}}.",
+  "MSIX_UPDATE_NOT_INSTALLED": "Windows không cập nhật Hub từ phiên bản {{fromVersion}} sang {{toVersion}}.",
+  "OS_DEPRECATED_DETAILS": "Để đảm bảo trải nghiệm tốt nhất và tiếp tục truy cập các tính năng mới, chúng tôi khuyến nghị nâng cấp lên một hệ điều hành được hỗ trợ.",
+  "OS_DEPRECATED_TEXT": "Unity Hub đã ngừng hỗ trợ hệ điều hành hiện tại của bạn, và bạn sẽ không còn nhận được các bản cập nhật hoặc tính năng mới.",
+  "RELEASE_CHANNEL_CHANGE_UNAVAILABLE": "Chuyển đổi kênh phát hành hiện chưa được hỗ trợ. Hệ thống cập nhật tự động của Unity Hub quản lý thiết lập này.",
+  "RESTART_EDITORS_OPEN_MESSAGE": "Các phiên bản Unity bạn đã mở từ Hub vẫn đang chạy. Cập nhật sẽ không đóng chúng đi, nhưng hãy lưu lại công việc trong từng phiên bản trước khi khởi động lại.",
+  "RESTART_EDITORS_OPEN_TITLE": "Các phiên bản Unity vẫn đang mở",
+  "RESTART_NOW": "Khởi động lại ngay",
+  "SEE_RELEASE_NOTES": "Xem ghi chú phát hành",
+  "UPDATE_ERROR_BANNER_TEXT": "Cập nhật không hoàn tất. Vui lòng tải xuống và cài đặt phiên bản mới nhất của Hub: <HubDownloadLink />",
+  "UPDATE_ERROR_BANNER_TITLE": "Đã xảy ra lỗi khi cập nhật Unity Hub.",
+  "UPDATE_READ_ONLY_LOCATION": "Unity Hub không thể cập nhật khi chạy từ vị trí này. Hãy thoát Hub, chuyển Unity Hub vào thư mục Applications rồi mở lại từ đó. Các dự án, bản Editor và cài đặt của bạn vẫn được giữ nguyên.",
+  "UPDATE_SIGNATURE_INVALID": "Chữ ký mã nguồn của bản cập nhật này không thể được xác minh, do đó bản cập nhật sẽ không được cài đặt."
+}

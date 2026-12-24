@@ -1,0 +1,12 @@
+{
+  "name": "vh-unity",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "@formatjs/icu-messageformat-parser": "3.5.23"
+  }
+}

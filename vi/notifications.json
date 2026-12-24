@@ -1,0 +1,16 @@
+{
+  "DISABLED_STATE_CONTENT": "Bật thông báo trong <SettingsLink /> để cập nhật về hoạt động trong không gian làm việc.",
+  "DISABLED_STATE_TITLE": "Thông báo đã bị tắt",
+  "EMPTY_STATE_CONTENT": "Các thông báo mới sẽ xuất hiện ở đây khi có hoạt động trong các không gian làm việc của bạn.",
+  "EMPTY_STATE_TITLE": "Đã cập nhật xong!",
+  "MARK_ALL_AS_READ": "Đánh dấu tất cả như đã đọc",
+  "NOTIFICATION": "Thông báo",
+  "NOTIFICATIONS": "Thông báo",
+  "NOTIFICATION_CENTER": "Trung tâm thông báo",
+  "NOTIFICATION_LIST": "Danh sách thông báo",
+  "NOTIFICATION_SETTINGS": "Cài đặt thông báo",
+  "SETTINGS": "cài đặt",
+  "SHOW_OS_NOTIFICATION": "Kiểm tra thông báo hệ điều hành",
+  "SHOW_OS_NOTIFICATION_BODY": "Đây là một thông báo mẫu từ Unity Hub!",
+  "SHOW_OS_NOTIFICATION_TITLE": "Thông báo mẫu từ Unity Hub"
+}

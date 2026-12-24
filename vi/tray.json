@@ -1,0 +1,16 @@
+{
+  "GO_TO_DASHBOARD": "Truy cập Unity Dashboard",
+  "OPEN_DEVTOOLS": "Mở công cụ phát triển",
+  "OPEN_HUB": "Mở Unity Hub",
+  "QUIT_HUB": "Thoát Unity Hub",
+  "RELOAD": "Tải lại Unity Hub",
+  "RESTART_AND_UPDATE": "Cập nhật và khởi động lại",
+  "RESTART_THE_HUB": "Khởi động lại Hub",
+  "SIGN_OUT_NAME": "Đăng xuất {{name}}",
+  "TROUBLESHOOTING": "Trợ giúp và hỗ trợ",
+  "TROUBLESHOOTING_DIAGNOSE_PROXY": "Chẩn đoán proxy",
+  "TROUBLESHOOTING_HUB_DOCUMENTATION": "Tài liệu hướng dẫn",
+  "TROUBLESHOOTING_OPEN_LOG_DIRECTORY": "Log",
+  "TROUBLESHOOTING_RELEASE_NOTES": "Nội dung cập nhật",
+  "TROUBLESHOOTING_REPORT_A_BUG": "Báo cáo lỗi"
+}
